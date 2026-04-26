@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+     Natural       0.98      0.98      0.98       423
+      Drowsy       0.96      0.97      0.96       223
+
+    accuracy                           0.97       646
+   macro avg       0.97      0.97      0.97       646
+weighted avg       0.97      0.97      0.97       646

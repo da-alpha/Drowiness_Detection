@@ -1,0 +1,194 @@
+[
+  {
+    "learning_rate": 0.001,
+    "batch_size": 16,
+    "dropout_rate": 0.3,
+    "dense_units": 64,
+    "val_accuracy": 0.9718,
+    "val_loss": 0.0864
+  },
+  {
+    "learning_rate": 0.001,
+    "batch_size": 16,
+    "dropout_rate": 0.3,
+    "dense_units": 128,
+    "val_accuracy": 0.9718,
+    "val_loss": 0.0755
+  },
+  {
+    "learning_rate": 0.001,
+    "batch_size": 16,
+    "dropout_rate": 0.5,
+    "dense_units": 64,
+    "val_accuracy": 0.9701,
+    "val_loss": 0.0917
+  },
+  {
+    "learning_rate": 0.001,
+    "batch_size": 16,
+    "dropout_rate": 0.5,
+    "dense_units": 128,
+    "val_accuracy": 0.9619,
+    "val_loss": 0.1101
+  },
+  {
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "dropout_rate": 0.3,
+    "dense_units": 64,
+    "val_accuracy": 0.9768,
+    "val_loss": 0.0663
+  },
+  {
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "dropout_rate": 0.3,
+    "dense_units": 128,
+    "val_accuracy": 0.9701,
+    "val_loss": 0.0849
+  },
+  {
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "dropout_rate": 0.5,
+    "dense_units": 64,
+    "val_accuracy": 0.9701,
+    "val_loss": 0.0924
+  },
+  {
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "dropout_rate": 0.5,
+    "dense_units": 128,
+    "val_accuracy": 0.9635,
+    "val_loss": 0.0953
+  },
+  {
+    "learning_rate": 0.0005,
+    "batch_size": 16,
+    "dropout_rate": 0.3,
+    "dense_units": 64,
+    "val_accuracy": 0.9735,
+    "val_loss": 0.0861
+  },
+  {
+    "learning_rate": 0.0005,
+    "batch_size": 16,
+    "dropout_rate": 0.3,
+    "dense_units": 128,
+    "val_accuracy": 0.9768,
+    "val_loss": 0.0756
+  },
+  {
+    "learning_rate": 0.0005,
+    "batch_size": 16,
+    "dropout_rate": 0.5,
+    "dense_units": 64,
+    "val_accuracy": 0.9701,
+    "val_loss": 0.0874
+  },
+  {
+    "learning_rate": 0.0005,
+    "batch_size": 16,
+    "dropout_rate": 0.5,
+    "dense_units": 128,
+    "val_accuracy": 0.9701,
+    "val_loss": 0.0898
+  },
+  {
+    "learning_rate": 0.0005,
+    "batch_size": 32,
+    "dropout_rate": 0.3,
+    "dense_units": 64,
+    "val_accuracy": 0.9751,
+    "val_loss": 0.0904
+  },
+  {
+    "learning_rate": 0.0005,
+    "batch_size": 32,
+    "dropout_rate": 0.3,
+    "dense_units": 128,
+    "val_accuracy": 0.9685,
+    "val_loss": 0.0946
+  },
+  {
+    "learning_rate": 0.0005,
+    "batch_size": 32,
+    "dropout_rate": 0.5,
+    "dense_units": 64,
+    "val_accuracy": 0.9685,
+    "val_loss": 0.092
+  },
+  {
+    "learning_rate": 0.0005,
+    "batch_size": 32,
+    "dropout_rate": 0.5,
+    "dense_units": 128,
+    "val_accuracy": 0.9751,
+    "val_loss": 0.0885
+  },
+  {
+    "learning_rate": 0.0001,
+    "batch_size": 16,
+    "dropout_rate": 0.3,
+    "dense_units": 64,
+    "val_accuracy": 0.9685,
+    "val_loss": 0.0928
+  },
+  {
+    "learning_rate": 0.0001,
+    "batch_size": 16,
+    "dropout_rate": 0.3,
+    "dense_units": 128,
+    "val_accuracy": 0.9701,
+    "val_loss": 0.0959
+  },
+  {
+    "learning_rate": 0.0001,
+    "batch_size": 16,
+    "dropout_rate": 0.5,
+    "dense_units": 64,
+    "val_accuracy": 0.9552,
+    "val_loss": 0.1127
+  },
+  {
+    "learning_rate": 0.0001,
+    "batch_size": 16,
+    "dropout_rate": 0.5,
+    "dense_units": 128,
+    "val_accuracy": 0.9602,
+    "val_loss": 0.1066
+  },
+  {
+    "learning_rate": 0.0001,
+    "batch_size": 32,
+    "dropout_rate": 0.3,
+    "dense_units": 64,
+    "val_accuracy": 0.9585,
+    "val_loss": 0.1214
+  },
+  {
+    "learning_rate": 0.0001,
+    "batch_size": 32,
+    "dropout_rate": 0.3,
+    "dense_units": 128,
+    "val_accuracy": 0.9652,
+    "val_loss": 0.1115
+  },
+  {
+    "learning_rate": 0.0001,
+    "batch_size": 32,
+    "dropout_rate": 0.5,
+    "dense_units": 64,
+    "val_accuracy": 0.9403,
+    "val_loss": 0.1458
+  },
+  {
+    "learning_rate": 0.0001,
+    "batch_size": 32,
+    "dropout_rate": 0.5,
+    "dense_units": 128,
+    "val_accuracy": 0.9536,
+    "val_loss": 0.1253
+  }
+]

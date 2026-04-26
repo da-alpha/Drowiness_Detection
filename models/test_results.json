@@ -1,0 +1,11 @@
+{
+  "best_params": {
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "dropout_rate": 0.3,
+    "dense_units": 64
+  },
+  "test_loss": 0.0744,
+  "test_accuracy": 0.9768,
+  "test_auc": 0.9937
+}
